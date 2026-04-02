@@ -1,0 +1,31 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+.o
+.d
+
+#Ignore logs folder and log files
+/logs
+.log
+
+#Ignore lock files
+.lock
+
+.bin
+.pdi
+.vitisWorkspace.json
+.vscode
+_ide/logs
+_ide/.wsdata
+
+
+CPP_project
+interface_stream
+_ide/.peers.ini
+_ide/settings.json
+_ide/version.ini
+_ide/workspace_journal_34624.py
+_ide/workspace_journal_39940.py
+_ide/workspace_journal.py
